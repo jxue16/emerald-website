@@ -248,17 +248,6 @@ export default function Team() {
         {/* Hidden for now: placeholder entries only.
         <Section title="Advisory Board" members={advisoryBoard} /> */}
 
-        {/* JOIN CTA */}
-        <div className="join-cta" style={{ backgroundColor: "#2a2925", padding: "56px", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 24 }}>
-          <div>
-            <p style={{ fontSize: 11, letterSpacing: "0.15em", textTransform: "uppercase", color: "rgba(232,245,239,0.5)", fontWeight: 500, marginBottom: 10 }}>Join us</p>
-            <h2 style={{ fontFamily: "'DM Serif Display', serif", fontSize: "clamp(23px, 5.6vw, 30px)", color: "#f0ede4", fontWeight: 400 }}>Interested in joining Emerald?</h2>
-          </div>
-          <a href="https://forms.gle/8wGfyMkKvLYXMXJX6" target="_blank" rel="noopener noreferrer" className="join-btn" style={{ backgroundColor: "#1a6e4a", color: "#e8f5ef", padding: "14px 32px", fontSize: 11, letterSpacing: "0.1em", textTransform: "uppercase", fontWeight: 500, textDecoration: "none" }}>
-            Apply now →
-          </a>
-        </div>
-
         <Footer />
       </div>
     </>
