@@ -9,6 +9,7 @@ const boardOfDirectors = [
   { name: "Ahmad Tabbara", role: "Director", photo: "/team/ahmad.jpg", linkedin: "https://www.linkedin.com/in/ahmad-jr-tabbara-521010232", bio: "" },
   { name: "Travis Chen", role: "Director", photo: "/team/travis.jpg", linkedin: "https://www.linkedin.com/in/travischen6/", bio: "" },
   { name: "Dhruv Dubey", role: "Director", photo: "/team/dhruv.jpg", linkedin: "https://www.linkedin.com/in/ddubey1", bio: "" },
+  { name: "Jingxing Zou", role: "Director", photo: "/team/jingxing.jpg", linkedin: "https://www.linkedin.com/in/jingxing-zou/", bio: "" },
   // Hidden for now: placeholder entries only.
   // { name: "Name", role: "Director", photo: "", linkedin: "https://linkedin.com", bio: "" },
   // { name: "Name", role: "Director", photo: "", linkedin: "https://linkedin.com", bio: "" },

@@ -7,7 +7,7 @@ const companies = [
   { name: "McKinsey & Company", domain: "mckinsey.com", logo: "/logos/mckinsey.svg" },
   { name: "Bain & Company", domain: "bain.com" },
   { name: "Boston Consulting Group", domain: "bcg.com" },
-  { name: "AstraZeneca", domain: "astrazeneca.com", logo: "/logos/astrazeneca.svg" },
+  { name: "Capital One", domain: "capitalone.com" },
   { name: "Deloitte", domain: "deloitte.com" },
   { name: "Booz Allen Hamilton", domain: "boozallen.com" },
   { name: "JPMorgan Chase", domain: "jpmorganchase.com" },

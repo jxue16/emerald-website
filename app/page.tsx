@@ -2,8 +2,6 @@
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 
-const RECRUITING_TERM = "Fall 2026 analyst cohort";
-const APPLICATION_FORM_URL = "https://forms.gle/8wGfyMkKvLYXMXJX6";
 
 const practices = [
   { num: "01", title: "Growth & Go-to-Market Strategy", desc: "Positioning, pricing, and launch plans that drive adoption and define where to win." },
@@ -229,19 +227,6 @@ export default function Home() {
 
       <div style={{ fontFamily: "'DM Sans', sans-serif", backgroundColor: "#f7f5ef", color: "#2a2925", minHeight: "100vh", display: "flex", flexDirection: "column" }}>
         <Nav />
-
-        {/* RECRUITING BANNER */}
-        <div className="recruit-banner">
-          <span className="recruit-dot" aria-hidden="true" />
-          <span className="recruit-label">Now recruiting</span>
-          <span className="recruit-text">
-            Applications for our {RECRUITING_TERM} are open. Apply via our{" "}
-            <a href={APPLICATION_FORM_URL} target="_blank" rel="noopener noreferrer" className="recruit-link">
-              application form
-            </a>
-            .
-          </span>
-        </div>
 
         {/* HERO */}
         <section className="hero-grid" style={{ flex: 1 }}>
